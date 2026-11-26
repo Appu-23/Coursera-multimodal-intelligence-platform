@@ -1,4 +1,9 @@
 
+# Project explanation link - https://1drv.ms/v/c/773c20dcb0dbfe3c/IQDW7zc2Xp4mTpqmBtEPF2Y1Af4A8WY1fEI47LLz-nejw_8?e=51H8Gz
+
+# Project demo link - https://drive.google.com/file/d/1UD_OCxFtqn48EAnk5fEOWB0UjH4IUvGz/view?usp=sharing
+
+
 # Coursera Multimodal Intelligence Platform
 
 An AI-powered educational analytics platform that helps educators
